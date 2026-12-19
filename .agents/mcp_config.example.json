@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "studio-one-midi": {
+      "command": "C:/tools/studio-one-midi-mcp/.venv/Scripts/python.exe",
+      "args": ["C:/tools/studio-one-midi-mcp/run_s1_mcp.py"],
+      "cwd": "C:/tools/studio-one-midi-mcp",
+      "env": {
+        "S1_MCP_MIDI_PORT": "S1-MCP",
+        "S1_MCP_CL_PORT": "S1-CL"
+      }
+    }
+  }
+}

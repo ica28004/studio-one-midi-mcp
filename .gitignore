@@ -1,0 +1,40 @@
+# Cloned reference OSS repositories (avoid nested .git)
+_oss_ref/
+
+# Audio & DAW large binaries
+*.wav
+*.flac
+*.mp3
+*.aiff
+*.aif
+*.song
+*.song.bak
+*.audioloop
+*.vstpreset
+
+# Python / Node / OS temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+Thumbs.db
+Desktop.ini
+
+# Secrets & credentials
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*.json
+
+# Studio One cache / third-party installers
+Cache/
+History/
+Media/
+loopMIDISetup*
+preview_mix.wav
